@@ -1,0 +1,194 @@
+/*general*/
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:whitesmoke;
+    color:white;
+    background-image: url("https://wallpapercave.com/wp/wp9081316.jpg");
+}
+/*Header*/
+header{
+  background:rgb(243, 80, 80);
+    border-style:double;
+    border-radius: 0px;
+    text-shadow: 3px 10px 20px black;
+    font-size: large;
+    color:white;
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+header h1{
+    margin: 0;
+}
+
+nav a{
+    color:whitesmoke;
+    margin: 0px 10px;
+    font-weight:initial;
+    text-decoration: none;
+}
+nav a:hover{
+    color:gray;
+}
+/*main section*/
+.main {
+    background: url(https://ik.imagekit.io/9k7yic5f8qm/mms_stage/image_DdUp0wXJ7.jpg)center/cover no-repeat;
+    color:white;
+    text-align:center;
+    text-shadow: 0px 3px 8px black;
+    border-style: ridge;
+    padding:120px 20px;
+    font-size:xx-large;
+    border-radius: 0px;
+}
+h2 {
+    color: black;
+}
+h3{
+    color:black;
+}
+h4{
+    color: white;
+}
+li{
+    color: black;
+}
+p{
+    color: black;
+}
+/*Dishes*/
+.dishes{
+    display: flex;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    gap: 20px;
+    justify-content:flex-start;
+    padding: 20px;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    
+}
+.dishes figure{
+    text-align:center;
+}
+.dishes img{
+    width:250px;
+    height:150px;
+    border-radius:30px;
+    box-shadow:0px 5px 10px black;
+    transition: transform 0.3s;
+}
+.dishes img:hover{
+    transform: translateY(-5px);
+}
+figcaption{
+    margin-top: 20px;
+    font-size: 1.3rem;
+    color:black;
+}
+/*Desserts*/
+.desserts{
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 20px;
+    justify-content:flex-start;
+    scrollbar-width: none;
+}
+
+.desserts figure{
+    text-align: center;
+}
+.desserts img{
+    width:170px ;
+    height:120px ;
+    border-radius: 20px;
+    box-shadow: 0px 5px 10px black;
+    transition: transform 0.3s;
+}
+.desserts img:hover{
+     transform: translateY(-8px);
+}
+.desserts figcaption{
+    margin-top: 20px;
+    font-size: 1rem;
+    color:black;
+}
+/*tiffines*/
+.tiffins{
+    display: flex;
+    flex-wrap: nowrap;
+    padding-left: 45px;
+    padding-top: 10px;
+    overflow-x: auto;
+    gap: 90px;
+    justify-content:space-evenly;
+    scrollbar-width: none;
+}
+.tiffins figure{
+    text-align: center;
+}
+.tiffins img{
+    width: 170px;
+    height: 120px;
+    border-radius: 20px;
+    border: 2px solid white;
+    box-shadow: 0px 5px 10px black;
+    transition: transform 0.3s;
+} 
+.tiffins img:hover{
+    transform: translateY(-8px);
+}
+
+    .toggle {
+      position: absolute;
+      left: -9999px;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+    }
+    .modal h4{
+        color: black;
+    }
+
+    .toggle:checked ~ .modal {
+      display: flex;
+    }
+
+    .backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+    }
+
+    .modal-panel {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 400px;
+      width: 90%;
+      z-index: 11;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .close {
+      cursor: pointer;
+      font-size: 20px;
+    }
